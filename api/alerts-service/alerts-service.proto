@@ -1,0 +1,7 @@
+syntax = "proto3";
+
+package alerts_service;
+
+option go_package = "github.com/fidesy-pay/alerts-service;alerts_service";
+
+service AlertsService {}
